@@ -7,3 +7,6 @@ terraform.tfstate.*.backup
 .terraform.lock.hcl
 node_modules
 dist
+
+# CI pins providers for the test examples (HashiCorp CI breach, HCSEC-2026-64)
+!examples/*/.terraform.lock.hcl
